@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokédex - Descubre todos los Pokémon</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1 class="title">Pokédex</h1>
+            <p class="subtitle">Explora el mundo de los Pokémon</p>
+        </header>
+
+        <!-- Main Pokedex Card -->
+        <main class="pokedex-container">
+            <div class="pokedex">
+                <!-- Pokemon Image Section -->
+                <div class="pokemon-image-section">
+                    <img id="pokemonImage" src="" alt="Pokemon Image" class="pokemon-image">
+                    <div class="image-background"></div>
+                </div>
+
+                <!-- Pokemon Info Section -->
+                <div class="pokemon-info-section">
+                    <!-- Pokemon ID -->
+                    <p class="pokemon-id" id="pokemonId">#001</p>
+
+                    <!-- Pokemon Name -->
+                    <h2 class="pokemon-name" id="pokemonName">Bulbasaur</h2>
+
+                    <!-- Pokemon Type -->
+                    <div class="pokemon-types" id="pokemonTypes">
+                        <span class="type-badge">Grass</span>
+                        <span class="type-badge">Poison</span>
+                    </div>
+
+                    <!-- Pokemon Description -->
+                    <p class="pokemon-description" id="pokemonDescription"></p>
+
+                    <!-- Pokemon Physical Info -->
+                    <div class="pokemon-physical-info">
+                        <div class="info-item">
+                            <span class="info-label">Altura</span>
+                            <span class="info-value" id="pokemonHeight">0.7m</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Peso</span>
+                            <span class="info-value" id="pokemonWeight">6.9kg</span>
+                        </div>
+                    </div>
+
+                    <!-- Pokemon Abilities -->
+                    <div class="abilities-section">
+                        <h3 class="section-title">Habilidades</h3>
+                        <div class="pokemon-abilities" id="pokemonAbilities">
+                            <span class="ability-badge">Overgrow</span>
+                        </div>
+                    </div>
+
+                    <!-- Pokemon Stats -->
+                    <div class="stats-section">
+                        <h3 class="section-title">Estadísticas Base</h3>
+                        <div class="pokemon-stats-detailed">
+                            <div class="stat-bar">
+                                <span class="stat-label">HP</span>
+                                <div class="stat-container">
+                                    <div class="stat-fill" id="statHP"></div>
+                                </div>
+                                <span class="stat-num" id="pokemonHP">45</span>
+                            </div>
+                            <div class="stat-bar">
+                                <span class="stat-label">ATK</span>
+                                <div class="stat-container">
+                                    <div class="stat-fill" id="statAttack"></div>
+                                </div>
+                                <span class="stat-num" id="pokemonAttack">49</span>
+                            </div>
+                            <div class="stat-bar">
+                                <span class="stat-label">DEF</span>
+                                <div class="stat-container">
+                                    <div class="stat-fill" id="statDefense"></div>
+                                </div>
+                                <span class="stat-num" id="pokemonDefense">49</span>
+                            </div>
+                           
+                            <div class="stat-bar">
+                                <span class="stat-label">SPD</span>
+                                <div class="stat-container">
+                                    <div class="stat-fill" id="statSpeed"></div>
+                                </div>
+                                <span class="stat-num" id="pokemonSpeed">45</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Navigation Buttons -->
+                    <div class="button-container">
+                        <button id="prevBtn" class="btn btn-previous">
+                            <span>← Anterior</span>
+                        </button>
+                        <button id="randomBtn" class="btn btn-random">
+                            <span>🎲 Aleatorio</span>
+                        </button>
+                        <button id="nextBtn" class="btn btn-next">
+                            <span>Siguiente →</span>
+                        </button>
+                    </div>
+
+                    <!-- Search Input -->
+                    <input 
+                        type="text" 
+                        id="searchInput" 
+                        class="search-input" 
+                        placeholder="Buscar por nombre o ID..."
+                    >
+                </div>
+            </div>
+        </main>
+
+        <!-- Loading Indicator -->
+        <div id="loading" class="loading hidden">
+            <div class="spinner"></div>
+            <p>Cargando Pokémon...</p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
